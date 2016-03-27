@@ -1,5 +1,5 @@
 ***
-# MacNCheese
+# MaccNCheese
 ***
 ## This is a school project for Compiler Construction @ BSU
 ---
